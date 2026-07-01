@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: movie-booking-system
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/moviebooking?currentSchema=public&TimeZone=Asia/Kolkata
+    username: admin
+    password: admin123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+
+  data:
+    mongodb:
+      uri: mongodb://admin:admin123@localhost:27017/moviebooking?authSource=admin
+
+server:
+  port: 8080
